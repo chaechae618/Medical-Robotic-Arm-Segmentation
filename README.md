@@ -41,6 +41,7 @@ An arm is thin and articulated, so most of its bounding box is background. The t
 ## 🏗️ Architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false}}%%
 flowchart LR
     F(["📷 RGB frames<br/>left, right, top"]):::input --> AUG["🎛️ Resize 512, normalise<br/>moderate augmentation"]:::rule
     PL(["✏️ Polygon labels"]):::input --> MK["⬛ Binary masks<br/>arm vs background"]:::rule
