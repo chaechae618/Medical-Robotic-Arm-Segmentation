@@ -21,6 +21,13 @@
 | My role | Mask generation from polygon labels, data pipeline, augmentation levels, model choice, training and evaluation |
 | Sibling work | [Needle-insertion-force-prediction](https://github.com/chaechae618/Needle-insertion-force-prediction) and [Bio-image-classification](https://github.com/chaechae618/Bio-image-classification), from the same internship |
 
+## 📌 Overview
+
+Pixel-level segmentation of a collaborative robot arm in camera images taken from three viewpoints.
+It uses SegFormer (MiT-b2 backbone) fine-tuned on **9,132 image-mask pairs** from seven capture sessions.
+On the validation split it reached **pixel accuracy 99.78%, mean IoU 98.57% and mean Dice 99.28%** after 48 epochs.
+The predicted masks also have smoother edges than the hand-drawn polygons they were trained on.
+
 ## 💡 Why this exists
 
 > 🤖 *A robot holding a needle next to a patient's spine. The camera says the arm is "somewhere in this box". That is not good enough.*
